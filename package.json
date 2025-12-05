@@ -1,0 +1,37 @@
+{
+  "name": "ripscloud",
+  "version": "1.0.0",
+  "description": "Validador de archivos RIPS - Aplicación web moderna y elegante",
+  "scripts": {
+    "dev": "parcel index.html --port 3000 --open",
+    "build": "parcel build index.html --dist-dir dist --public-url ./",
+    "watch": "parcel watch index.html",
+    "clean": "rm -rf dist .parcel-cache"
+  },
+  "keywords": [
+    "rips",
+    "validador",
+    "archivos",
+    "typescript",
+    "tailwind",
+    "vanilla-js"
+  ],
+  "author": "RIPSCloud Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "autoprefixer": "^10.4.16",
+    "parcel": "^2.12.0",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.4.0",
+    "typescript": "^5.3.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

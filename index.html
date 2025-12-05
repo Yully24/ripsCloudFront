@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RIPSCloud - Validador de Archivos RIPS</title>
+    <meta name="description" content="Validador moderno y elegante para archivos RIPS. Herramienta profesional para validación de datos de salud.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/src/assets/logo.svg">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'rips-blue': {
+                            50: '#EFF6FF',
+                            500: '#3B82F6',
+                            800: '#1E40AF',
+                        },
+                        'rips-success': '#10B981',
+                        'rips-error': '#EF4444',
+                        'rips-warning': '#F59E0B',
+                        'rips-gray': {
+                            50: '#F9FAFB',
+                            500: '#6B7280',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body class="bg-gray-50 font-sans antialiased">
+    <!-- Root de la aplicación -->
+    <div id="app" class="min-h-screen">
+        <!-- Loading inicial -->
+        <div id="loading" class="flex items-center justify-center min-h-screen bg-blue-50">
+            <div class="text-center">
+                <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-500 mx-auto mb-4"></div>
+                <p class="text-blue-800 font-medium">Cargando RIPSCloud...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Configuración (debe cargarse PRIMERO) -->
+    <script src="./config.js"></script>
+    
+    <!-- Script principal de la aplicación -->
+    <script src="./app.js"></script>
+</body>
+</html>
